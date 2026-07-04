@@ -1,0 +1,20 @@
+{
+  "name": "morningbrief",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Daily pre-market briefing with SEC filing diffs",
+  "type": "module",
+  "scripts": {
+    "brief": "tsx src/jobs/morningBrief.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
